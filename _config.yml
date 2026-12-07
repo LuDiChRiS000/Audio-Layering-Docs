@@ -1,4 +1,4 @@
 # Written by Asset Publishing Assistant. Edit in its Docs tab so the next publish keeps your changes.
 title: "AudioLayering"
 description: "Create and edit layered audio clips directly inside Unity with AudioLayering, streamlining your workflow without external tools or file imports."
-theme: jekyll-theme-slate
+theme: jekyll-theme-primer

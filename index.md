@@ -1,15 +1,14 @@
-# AudioLayering
-
-AudioLayering is a Unity Editor extension designed to simplify audio composition by allowing you to layer multiple audio clips directly within the Unity Editor. It enables quick creation and editing of new audio clips without needing to leave Unity or use external audio tools.
+AudioLayering is a Unity Editor extension designed to simplify audio composition by enabling you to layer multiple audio clips directly within the Unity Editor. It allows quick creation and editing of new audio clips without leaving Unity or using external audio tools.
 
 ---
 
 ## Features
 
 - Combine multiple audio clips into a single layered audio file.
-- Edit and adjust your audio compositions easily within the Unity Editor.
-- Save and reuse audio layering compositions for later edits.
-- Streamlines audio workflow by eliminating the need for manual import/export cycles.
+- Edit and adjust your audio compositions within the Unity Editor.
+- Add fade effects to individual clips or entire tracks.
+- Save and reuse audio layering compositions for later editing.
+- Streamline your audio workflow without manual import/export cycles.
 
 ---
 
@@ -18,40 +17,54 @@ AudioLayering is a Unity Editor extension designed to simplify audio composition
 ### Installation
 
 1. Download and import the AudioLayering package into your Unity project.
-2. Once imported, the AudioLayering window can be accessed via the Unity Editor menu.
+2. Access the AudioLayering window through the Unity Editor menu.
 
 ### Opening the AudioLayering Window
 
-Open the AudioLayering window through the menu:
+Open the main interface by navigating to:
 
 ```
 Window > Audio Layering
 ```
 
-This will launch the main interface for combining and editing audio clips.
+This launches the interface to combine and edit audio clips.
 
-![AudioLayering window interface](images/audio-layering-window.png)
+![Audio Layering Window](images/audio-layering-window.png)
 
 ---
 
 ## Usage
 
-1. **Add Audio Clips:** Drag and drop audio clips into the AudioLayering window or use the file selection interface.
-2. **Arrange Layers:** Adjust the order and timing of layers to define how clips combine.
-3. **Preview Composition:** Use playback controls to listen to your layered audio.
-4. **Save Composition:** Save your layering setup as an asset for reuse or further editing.
-5. **Export:** Export the combined audio clip for use in your project.
+1. **Add Audio Clips:** Drag and drop audio clips into the AudioLayering window or use the file selection interface to import clips.
+
+2. **Arrange Layers:** Reorder audio clips and set timing offsets along the timeline to define how the layers combine.
+
+3. **Adjust Playback Position:** Drag the playhead along the timeline to preview specific sections of your layered composition in real time.
+
+4. **Add Fades:**
+   - Select the **yellow fade block** at the end of each audio clip to create fade-in or fade-out effects on that clip.
+   - Use the **magenta fade block** on each track to apply fades affecting the entire track's audio.
+
+5. **Edit Clips:** Select clips to **cut**, **copy**, **paste**, or **trim** sections directly within the timeline for precise control.
+
+6. **Adjust Volume:** Modify individual track volumes to balance the layers within the mix.
+
+7. **Preview Composition:** Use the playback controls to listen to your layered audio and make adjustments as needed.
+
+8. **Save Composition:** Save your layering setup as an asset for future reuse or further editing within Unity.
+
+9. **Export:** Export the combined audio clip as a new audio asset ready for use in your project.
 
 ---
 
 ## Editor API
 
-AudioLayering exposes an editor window class for its interface:
+AudioLayering provides an editor window class that encapsulates its functionality:
 
 ```csharp
 public class AudioLayeringWindow : EditorWindow
 {
-    // Functionality to add, arrange, preview, save, and export audio layers.
+    // Methods and properties to add, arrange, preview, save, and export audio layers.
 }
 ```
 
@@ -61,10 +74,10 @@ All audio layering operations are performed within this editor window.
 
 ## Support and Resources
 
-- Official online documentation: [AudioLayering Docs](https://ludichris000.github.io/Audio-Layering-Docs/)
-- Publisher website: [chrisburns.com.au](https://chrisburns.com.au)
-- Community support and discussion: [Discord Server](https://discord.com/invite/ajDgWPmSBS)
-- Publisher Asset Store page: [Unity Asset Store](https://assetstore.unity.com/publishers/36542)
+- Official Documentation: [AudioLayering Docs](https://ludichris000.github.io/Audio-Layering-Docs/)
+- Publisher Website: [chrisburns.com.au](https://chrisburns.com.au)
+- Community Support: [Discord Server](https://discord.com/invite/ajDgWPmSBS)
+- Publisher Asset Store Page: [Unity Asset Store](https://assetstore.unity.com/publishers/36542)
 
 ---
 
@@ -74,6 +87,4 @@ AudioLayering is distributed under the standard Unity Asset Store licensing term
 
 ---
 
-Explore the AudioLayering tool now to streamline your audio workflow and quickly create custom layered audio clips within Unity.  
-
-For detailed usage instructions and API guides, refer to the official documentation linked above.
+Explore the AudioLayering tool now to streamline your audio workflow and quickly create custom layered audio clips within Unity. Refer to the official documentation for detailed usage instructions and API guidance.
